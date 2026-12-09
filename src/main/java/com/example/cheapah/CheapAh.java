@@ -88,8 +88,8 @@ public class CheapAh implements ClientModInitializer {
     private static Cheapest findCheapest(GenericContainerScreenHandler handler) {
         Slot best = null;
         long bestPrice = Long.MAX_VALUE;
-        int total = handler.getRows() * 9;
-        for (int i = 0; i < total; i++) {
+        int slotCount = handler.getRows() * 9;
+        for (int i = 0; i < slotCount; i++) {
             Slot slot = handler.slots.get(i);
             ItemStack stack = slot.getStack();
             if (stack.isEmpty()) continue;
