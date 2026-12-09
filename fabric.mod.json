@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cheapah",
+  "version": "1.0.0",
+  "name": "CheapAH",
+  "description": "Показывает самую дешёвую цену на аукционе, покупка по клику, подсветка в /search.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.cheapah.CheapAh"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
